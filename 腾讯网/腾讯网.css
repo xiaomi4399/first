@@ -1,0 +1,78 @@
+.header{
+    width: 100%;
+    height: 72px;
+    padding-left: 40px;
+    padding-right: 40px;
+    background-image:url("image/bg.png") ;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items:center ;
+}
+.logo{
+    width: 124px;
+    height: 32px;}
+.yun{
+    width: 18px;
+    height: 18px;
+    margin-left: 5px;
+}
+.margin-5{
+    margin-left: 5px;
+}
+.left *{
+    vertical-align: middle;
+}
+button{
+    border:none;
+    border-radius: 18px;
+    height: 19px;
+}
+.center{
+    height: 30px;
+    border-radius: 18px;
+    background-color:#f3f2f1 ;
+    padding-left: 20px;
+    /*margin-left: 165px;*/
+}
+.center * {
+    vertical-align: middle;
+}
+input{
+    width: 262px;
+    height: 25px;
+    border:none;
+    border-radius: 18px;
+    background-color:#f3f2f1 ;
+    outline: none;
+}
+.email{
+    width: 25.6px;
+    height: 25.6px;
+    margin-right: 6px;
+}
+.game{
+    width: 25.6px;
+    height: 25.6px;
+    margin-right: 6px;
+}
+.margin-24{
+    margin-right: 24px;
+}
+.right *{
+    vertical-align: middle;
+}
+.right > button{
+    width: 80px;
+    height: 36px;
+    border: 1px solid #3578ff;
+    border-radius: 36px ;
+    background-color: #fff;
+    color: #3578ff;
+    font-size: 16px;
+    font-weight: 700;
+}
+body{
+    font-family: PingFang SC, system-ui, -apple-system, Segoe UI, Rototo, Helvetica, Arial, sans-serif;
+    font-size: 13px;
+}
